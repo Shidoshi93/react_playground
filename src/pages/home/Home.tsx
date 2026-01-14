@@ -1,8 +1,15 @@
-﻿
-function Home() {
-  return (
-    <div>Componente Home</div>
-  )
+﻿interface homeProps {
+    titulo: string;
+    texto: string;
 }
 
-export default Home
+function Home({titulo, texto}: homeProps) {
+    return (
+        <div>
+            <h2>{titulo}</h2>
+            <p>{texto}</p>
+        </div>
+    );
+}
+
+export default Home;
